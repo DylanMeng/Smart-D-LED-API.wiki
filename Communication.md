@@ -37,6 +37,6 @@ DATA: Different for each command but the number of bytes is always pair.
 * SENT: 12 FF A0 00
 * RECEIVED: A0 00
 
-## Consult mode_hex_command.h for additional command structure.
+## Consult api_commands.h for additional command structure.
 
 
